@@ -1,0 +1,19 @@
+# CI4 Environment
+.env
+/public/index.php
+
+# Writable Directory
+/writable/
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# IDE
+/.vscode/
+.idea/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
