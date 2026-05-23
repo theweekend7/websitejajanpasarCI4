@@ -15,7 +15,6 @@
 </head>
 <body class="dashboard-body">
 
-<!-- ── SIDEBAR ─────────────────────────────────────────── -->
 <div class="sidebar" id="sidebar">
     <div class="sidebar-header">
         <a href="/" class="sidebar-brand">
@@ -44,7 +43,7 @@
         <?php if ($role === 'admin'): ?>
         <div class="sidebar-section">Dashboard</div>
         <a href="/admin/dashboard" class="sidebar-link <?= strpos(current_url(), '/admin/dashboard') !== false ? 'active' : '' ?>">
-            <i class="bi bi-speedometer2"></i><span>Dashboard</span>
+            <span>DASHBOARD</span>
         </a>
         <div class="sidebar-section">PRODUK</div>
         <a href="/admin/products" class="sidebar-link <?= strpos(current_url(), '/admin/products') !== false ? 'active' : '' ?>">
@@ -54,7 +53,7 @@
             <i class="bi bi-plus-circle"></i><span>Tambah Produk</span>
         </a>
         <div class="sidebar-section">LAPORAN</div>
-        <a href="/kasir/sales-report" class="sidebar-link <?= strpos(current_url(), '/kasir/sales-report') !== false ? 'active' : '' ?>">
+        <a href="/admin/sales-report" class="sidebar-link <?= strpos(current_url(), '/admin/sales-report') !== false ? 'active' : '' ?>">
             <i class="bi bi-graph-up"></i><span>Laporan Penjualan</span>
         </a>
         <div class="sidebar-section">MANAJEMEN</div>
@@ -93,7 +92,6 @@
     </nav>
 </div>
 
-<!-- ── MAIN AREA ─────────────────────────────────────────── -->
 <div class="dashboard-main" id="dashboardMain">
 
     <!-- Topbar -->

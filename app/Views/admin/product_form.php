@@ -9,7 +9,7 @@
     </a>
     <div>
         <h4 class="page-dash-title mb-1"><?= $isEdit ? 'Edit Produk' : 'Tambah Produk Baru' ?></h4>
-        <p class="text-muted mb-0"><?= $isEdit ? 'Perbarui informasi produk' : 'Lengkapi form untuk menambahkan produk' ?></p>
+        <p class="text-muted mb-0"><?= $isEdit ? 'Perbarui informasi produk' : 'Lengkapi data produk baru' ?></p>
     </div>
 </div>
 
@@ -56,7 +56,7 @@
                         <div class="form-group-premium">
                             <label class="form-label-premium">Harga <span class="text-danger">*</span></label>
                             <div class="input-icon-wrap">
-                                <span class="input-icon-text">Rp</span>
+                                <span class="input-icon-text"></span>
                                 <input type="number" name="price" class="form-control form-control-premium ps-12"
                                        value="<?= $product['price'] ?? old('price') ?>"
                                        placeholder="0" min="0" required>
@@ -97,9 +97,7 @@
             </div>
         </div>
 
-        <!-- Sidebar: Image + Settings -->
         <div class="col-lg-4">
-            <!-- Image Upload -->
             <div class="dash-card p-4 mb-4" data-aos="fade-left">
                 <h6 class="form-section-title mb-4"><i class="bi bi-image me-2"></i>Gambar Produk</h6>
                 <div class="image-upload-area" id="imageUploadArea">
@@ -109,7 +107,7 @@
                     <div id="uploadPlaceholder" class="upload-placeholder">
                         <i class="bi bi-cloud-upload"></i>
                         <div>Klik atau drag foto di sini</div>
-                        <small>JPG, PNG, WEBP (max 2MB)</small>
+                        <small>JPG, PNG, (max 2MB)</small>
                     </div>
                     <img id="imagePreview" src="" alt="" class="img-preview d-none">
                     <?php endif; ?>
@@ -120,7 +118,6 @@
                 </button>
             </div>
 
-            <!-- Settings -->
             <div class="dash-card p-4" data-aos="fade-left" data-aos-delay="100">
                 <h6 class="form-section-title mb-4"><i class="bi bi-gear me-2"></i>Pengaturan</h6>
                 <div class="form-check form-check-premium mb-3">
@@ -145,7 +142,6 @@
 <?= $this->endSection() ?>
 <?= $this->section('scripts') ?>
 <script>
-// Image preview
 document.getElementById('imageInput').addEventListener('change', function(e) {
     const file = e.target.files[0];
     if (!file) return;

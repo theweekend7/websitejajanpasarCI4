@@ -359,7 +359,7 @@ class Admin extends BaseController
             'endDate'     => $endDate,
             'groupBy'     => $groupBy,
         ];
-        return view('admin/sales_report', $data);
+        return view('admin/sales-report', $data);
     }
 
     public function exportSalesReport()

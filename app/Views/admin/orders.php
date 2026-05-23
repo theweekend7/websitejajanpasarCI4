@@ -3,8 +3,8 @@
 
 <div class="dash-page-header" data-aos="fade-down">
     <div>
-        <h1 class="dash-page-title">Kelola Pesanan</h1>
-        <p class="dash-page-subtitle">Pantau semua pesanan yang masuk</p>
+        <h1 class="dash-page-title">Total Pesanan</h1>
+        <p class="dash-page-subtitle">Data pesanan</p>
     </div>
 </div>
 

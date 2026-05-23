@@ -3,8 +3,8 @@
 
 <div class="dash-page-header" data-aos="fade-down">
     <div>
-        <h1 class="dash-page-title">Rekening Bank</h1>
-        <p class="dash-page-subtitle">Kelola rekening bank untuk pembayaran customer</p>
+        <h1 class="dash-page-title">Nomor Rekening Bank</h1>
+        <p class="dash-page-subtitle">Atur nomer rekening bank</p>
     </div>
     <button class="btn-dash-primary" data-bs-toggle="modal" data-bs-target="#addBankModal">
         <i class="bi bi-plus-lg me-2"></i>Tambah Rekening
@@ -15,7 +15,7 @@
     <div class="col-lg-8" data-aos="fade-up">
         <div class="dash-card">
             <div class="dash-card-header">
-                <h6 class="dash-card-title">Daftar Rekening Aktif</h6>
+                <h6 class="dash-card-title">Daftar Nomor rekening Aktif</h6>
                 <span class="badge-count"><?= count($accounts) ?> rekening</span>
             </div>
             <div class="row g-3 p-4">

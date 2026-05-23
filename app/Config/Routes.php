@@ -18,7 +18,7 @@ $routes->get('/register', 'Auth::register');
 $routes->post('/register', 'Auth::doRegister');
 $routes->get('/logout', 'Auth::logout');
 
-// ─── Customer Routes ─────────────────────────────────────────
+// ─── Customer Routes
 $routes->group('customer', ['filter' => 'auth:customer'], function ($routes) {
     $routes->get('catalog', 'Customer::catalog');
     $routes->get('product/(:segment)', 'Customer::productDetail/$1');
@@ -34,7 +34,7 @@ $routes->group('customer', ['filter' => 'auth:customer'], function ($routes) {
     $routes->post('profile/update', 'Customer::updateProfile');
 });
 
-// ─── Admin Routes ─────────────────────────────────────────────
+// ─── Admin Routes
 $routes->group('admin', ['filter' => 'auth:admin'], function ($routes) {
     $routes->get('/', 'Admin::dashboard');
     $routes->get('dashboard', 'Admin::dashboard');
@@ -66,9 +66,12 @@ $routes->group('admin', ['filter' => 'auth:admin'], function ($routes) {
     $routes->get('bank-accounts', 'Admin::bankAccounts');
     $routes->post('bank-accounts/store', 'Admin::storeBankAccount');
     $routes->post('bank-accounts/delete/(:num)', 'Admin::deleteBankAccount/$1');
+
+    // sales-report
+    $routes->get('sales-report', 'Admin::salesReport');
 });
 
-// ─── Kasir Routes ─────────────────────────────────────────────
+// ─── Kasir Routes
 $routes->group('kasir', ['filter' => 'auth:kasir'], function ($routes) {
     $routes->get('/', 'Kasir::dashboard');
     $routes->get('dashboard', 'Kasir::dashboard');
@@ -77,13 +80,12 @@ $routes->group('kasir', ['filter' => 'auth:kasir'], function ($routes) {
     $routes->post('deliveries/update/(:num)', 'Kasir::updateDelivery/$1');
     $routes->get('sales-report', 'Kasir::salesReport');
     $routes->get('sales-report/export', 'Kasir::exportReport');
-    $routes->get('balance-report', 'Kasir::balanceReport');
     $routes->get('orders', 'Kasir::orders');
     $routes->get('orders/(:num)', 'Kasir::orderDetail/$1');
     $routes->post('orders/confirm-payment/(:num)', 'Kasir::confirmPayment/$1');
 });
 
-// ─── API Routes (AJAX) ────────────────────────────────────────
+//  API Routes (AJAX)
 $routes->group('api', function ($routes) {
     $routes->get('products', 'Api::products');
     $routes->get('cart/count', 'Api::cartCount');
